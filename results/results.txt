@@ -1,0 +1,14 @@
+Messages: 1000 (train 800, test 200)
+Accuracy : 0.895
+Precision: 0.806
+Recall   : 0.847
+F1 score : 0.826
+Confusion matrix -> TP=50 FP=12 FN=9 TN=129
+
+Most spam-indicative words: offer, winner, discount, now, cash, free, limited, click
+Most ham-indicative words : tomorrow, lab, notes, meeting, class, project, practice, bus
+
+Try it:
+  spam  <- Congratulations you are selected to claim a free cash prize now
+  ham   <- Can we move the lab meeting to tomorrow evening please
+  spam  <- urgent limited offer click to win a voucher

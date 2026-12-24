@@ -1,0 +1,2 @@
+# only needed for the optional sklearn cross-check test
+scikit-learn
